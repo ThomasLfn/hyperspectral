@@ -1,0 +1,5 @@
+venv/
+__pycache__/
+*.mat
+*.hdr
+.ipynb_checkpoints/
